@@ -1,0 +1,45 @@
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+}
+
+#root {
+  display: flex;
+  overflow: hidden;
+}
+
+h1 {
+  font-size: 3.2em;
+  transform: rotate(-90deg);
+  position: fixed;
+  transform-origin: center center;
+  top: 1em;
+  left: -1em;
+  z-index: -1000;
+}
+
+.outline {
+  border: 1px solid rgb(194, 123, 16);
+  width: 100%;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+.grid-container > div:nth-child(odd) {
+  border-right: 1px solid rgb(194, 123, 16);
+}
+
+.grid-container > div:nth-child(-n + 2) {
+  border-bottom: 1px solid rgb(194, 123, 16);
+}
